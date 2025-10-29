@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Google Maps Marker</title>
+    <style>
+      #map { height: 500px; width: 100%; }
+    </style>
+  </head>
+  <body>
+    <div id="map"></div>
+
+    <script>
+      // Replace these with your coordinates
+      const lat = 33.6844;    // example: Lahore
+      const lng = 73.0479;
+
+      function initMap() {
+        const myLatLng = { lat: lat, lng: lng };
+
+        // Create the map centered on our coordinates
+        const map = new google.maps.Map(document.getElementById("map"), {
+          zoom: 14,
+          center: myLatLng,
+        });
+
+        // Create a marker and place it on the map
+        const marker = new google.maps.Marker({
+          position: myLatLng,
+          map,
+          title: "Yahan marker hai",
+        });
+
+        // Optional: info window that opens when marker clicked
+        const info = new google.maps.InfoWindow({
+          content: `<b>Location</b><br>Lat: ${lat}<br>Lng: ${lng}`,
+        });
+        marker.addListener("click", () => info.open(map, marker));
+      }
+    </script>
+
+    <!-- load Google Maps API: replace YOUR_API_KEY -->
+    <script async
+      src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDbOIc0otL4tOnxTFQqEo-x4aCe6QhANl4">
+    </script>
+  </body>
+</html>

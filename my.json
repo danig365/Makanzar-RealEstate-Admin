@@ -1,0 +1,88 @@
+{
+  "title": "Corner 3 Marla House Near Park",
+  "slug": "corner-3-marla-house-near-park",
+  "cityId": 917,
+  "areaId": 2,
+  "type": "HOUSE",
+  "listingType": "SALE",
+  "status": "ACTIVE",
+  "price": "12500000.00",
+  "description": "Brand new construction, wide road, near market.",
+  "addressLine": "Street 5, Block B",
+  "bedrooms": 3,
+  "bathrooms": 4,
+  "areaSize": 3,
+  "areaUnit": "Marla",
+  "latitude": 31.5204,
+  "longitude": 74.3587,
+  "isNegotiable": true,
+  "contactName": "Ali",
+  "contactPhone": "03001234567",
+  "contactEmail": "owner@example.com",
+  "featuresJson": {
+    "facing": "East",
+    "flooring": "Tiles"
+  },
+  "ownerId": "cmfwwhlk60000mw0i5kzy99ad",
+  "publishedAt": "2025-09-13T09:30:00.000Z",
+  "images": [
+    {
+      "imageUrl": "https://cdn.example.com/img1.jpg",
+      "isPrimary": true
+    },
+    {
+      "imageUrl": "https://cdn.example.com/img2.jpg",
+      "sortOrder": 1
+    }
+  ],
+  "amenityKeys": [
+    "PARKING",
+    "GAS"
+  ]
+}
+
+
+
+
+
+{
+    "title": "asdfa",
+    "slug": "asdfa",
+    "price": "1000",
+    "description": "asdf",
+    "addressLine": "raja road",
+    "bedrooms": 4,
+    "bathrooms": 4,
+    "areaSize": 5,
+    "contactName": "Ali Irfan",
+    "contactPhone": "03431679097",
+    "contactEmail": "pubgilover36@gmail.com",
+    "cityId": 5,
+    "areaId": 2,
+    "type": "HOUSE",
+    "listingType": "SALE",
+    "status": "ACTIVE",
+    "areaUnit": "Marla",
+    "images": [
+        {
+            "imageUrl": "https://media.martoo.store/files/1759060773441-WhatsApp_Image_2025-09-19_at_12.21.12_AM.jpeg",
+            "isPrimary": true
+        },
+        {
+            "imageUrl": "https://media.martoo.store/files/1759060828592-WhatsApp_Image_2025-09-19_at_12.12.34_AM.jpeg",
+            "sortOrder": 1
+        }
+    ],
+    "isNegotiable": true,
+    "amenityKeys": [
+        "Ali"
+    ],
+    "latitude": 31.5204,
+    "longitude": 74.3587,
+    "featuresJson": {
+        "facing": "East",
+        "flooring": "Tiles"
+    },
+    "ownerId": "cmfwwhlk60000mw0i5kzy99ad",
+    "publishedAt": "2025-09-28T12:00:36.036Z"
+}

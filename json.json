@@ -1,0 +1,130 @@
+{
+    "title": "hoome iin sadhoke and have the beautifull view in the front ",
+    "slug": "hoome-iin-sadhoke-and-have-the-beautifull-view-in-the-front-",
+    "description": "asdfasd",
+    "type": "HOUSE",
+    "listingType": "SALE",
+    "status": "PAUSED",
+    "price": "1000",
+    "isNegotiable": true,
+    "bedrooms": 3,
+    "bathrooms": 4,
+    "areaSize": 2,
+    "areaUnit": "Marla",
+    "cityId": 913,
+    "areaId": 5,
+    "addressLine": "raja road",
+    "latitude": 31.5204,
+    "longitude": 74.3587,
+    "contactName": "Ali Irfan",
+    "contactEmail": "pubgilover36@gmail.com",
+    "contactPhone": "03431679097",
+    "contactWhatsapp": null,
+    "contactMessageTmpl": null,
+    "coverImageUrl": null,
+    "featuresJson": {
+        "facing": "East",
+        "flooring": "Tiles"
+    },
+    "ownerId": "cmfwwhlk60000mw0i5kzy99ad",
+    "isDeleted": false,
+    "createdAt": "2025-09-28T12:05:05.283Z",
+    "updatedAt": "2025-09-28T15:15:23.058Z",
+    "publishedAt": "2025-09-28T12:05:05.060Z",
+    "city": {
+        "id": 913,
+        "name": "Abbottabad",
+        "slug": "abbottabad",
+        "createdAt": "2025-09-27T11:58:12.489Z",
+        "updatedAt": "2025-09-27T11:58:12.489Z"
+    },
+    "area": {
+        "id": 5,
+        "name": "Bahria Town C",
+        "slug": "bahria-town-c",
+        "cityId": 913,
+        "createdAt": "2025-09-28T10:45:35.302Z",
+        "updatedAt": "2025-09-28T10:45:35.302Z"
+    },
+    "owner": {
+        "id": "cmfwwhlk60000mw0i5kzy99ad",
+        "name": "Ali Irfan"
+    },
+    "images": [
+        {
+            "propertyId": "cmg3nkbk30017ns0iitoriq4k",
+            "imageUrl": "https://media.martoo.store/files/1759072322797-fav.png",
+            "isPrimary": true,
+            "sortOrder": 0
+        }
+    ],
+    "amenities": [
+        {
+            "propertyId": "cmg3nkbk30017ns0iitoriq4k",
+            "amenityId": 15,
+            "amenity": {
+                "id": 15,
+                "key": "asdfa",
+                "label": "Asdfa"
+            }
+        },
+        {
+            "propertyId": "cmg3nkbk30017ns0iitoriq4k",
+            "amenityId": 16,
+            "amenity": {
+                "id": 16,
+                "key": "safad",
+                "label": "Safad"
+            }
+        }
+    ],
+    "amenityKeys": [
+        "ALI_470889"
+    ]
+},
+
+
+
+
+
+
+{
+  "title": "string",
+  "description": "string",
+  "addressLine": "string",
+  "type": "HOUSE",
+  "listingType": "SALE",
+  "status": "DRAFT",
+  "areaUnit": "string",
+  "contactName": "string",
+  "contactPhone": "string",
+  
+  "contactEmail": "string",
+  "featuresJson": {
+    "additionalProp1": {}
+  },
+  "ownerId": "string",
+  "slug": "string",
+  "cityId": 0,
+  "areaId": 0,
+  "bedrooms": 0,
+  "bathrooms": 0,
+  "areaSize": 0,
+  "latitude": 0,
+  "longitude": 0,
+  "isNegotiable": true,
+  "price": "string",
+  "publishedAt": "2025-09-28T18:53:10.938Z",
+  "images": [
+    {
+      "id": 101,
+      "propertyId": "clz0m2q2g0001abcde9fghij",
+      "imageUrl": "https://cdn.example.com/img1.jpg",
+      "isPrimary": true,
+      "sortOrder": 0
+    }
+  ],
+  "amenityKeys": [
+    "string"
+  ]
+}
